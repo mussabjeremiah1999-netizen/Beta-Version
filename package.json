@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "**A comprehensive, single-page front-end system for shift management, staff scheduling, electric fence monitoring, and security operations at Bagamoyo Sugar Company.**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mussabjeremiah1999-netizen/Beta-Version.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mussabjeremiah1999-netizen/Beta-Version/issues"
+  },
+  "homepage": "https://github.com/mussabjeremiah1999-netizen/Beta-Version#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
